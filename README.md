@@ -1,5 +1,7 @@
 # Sales_Dashboard_Using_Tableau
 ## Tableau
+### Live Project Link: https://public.tableau.com/app/profile/ashok.rathod8613/viz/Sales_Tablueau_Dashboard/Dashboard1
+### My Tableau Portfolio Link: https://public.tableau.com/app/profile/ashok.rathod8613/vizzes 
 ## 📊 Tableau Sales Dashboard Project
 ## 🎯 Project Objective
 
